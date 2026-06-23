@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.cart {
+  width: 500px;
+  margin: 50px auto;
+}
+
+.add-btn {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.controls button {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
